@@ -1,0 +1,31 @@
+PRIYA PATEL
+Email: priya.patel@example.com | Phone: +1-555-723-8190 | Location: Boston, MA
+LinkedIn: linkedin.com/in/priyapatel-ds | GitHub: github.com/priyapatel-data
+
+PROFESSIONAL SUMMARY
+Data Scientist with 3+ years of hands-on experience in statistical analysis, predictive modeling, machine learning, and data visualization. Proficient in Python, SQL, Scikit-learn, Pandas, NumPy, Tableau, and NLP. Experienced in delivering end-to-end data pipelines and business intelligence dashboards.
+
+TECHNICAL SKILLS
+- Languages: Python, R, SQL, Bash
+- ML & Statistics: Scikit-learn, XGBoost, Regression, Classification, Clustering, NLP, Feature Engineering
+- Data Analysis: Pandas, NumPy, SciPy, Jupyter, Polars
+- Visualization: Tableau, Power BI, Matplotlib, Seaborn, Plotly
+- Tools & Databases: Git, PostgreSQL, Snowflake, AWS S3, Docker
+
+PROFESSIONAL EXPERIENCE
+Data Scientist | Quant Analytics Corp (2022 – Present)
+- Developed customer churn prediction models using XGBoost and Scikit-learn, achieving 88% ROC-AUC.
+- Built automated ETL pipelines in Python to process and clean 2M+ records daily from PostgreSQL.
+- Conducted A/B testing statistical analyses on product feature rollouts.
+- Designed interactive Tableau executive dashboards for sales forecasting and KPI tracking.
+
+Junior Data Analyst | Insight Metrics (2021 – 2022)
+- Extracted and queried data using complex SQL queries and window functions.
+- Performed exploratory data analysis (EDA) and built regression models for customer segmentation.
+
+EDUCATION
+Master of Science in Data Science | Boston University (2019 – 2021)
+Bachelor of Science in Statistics | University of Massachusetts (2015 – 2019)
+
+CERTIFICATIONS
+- IBM Data Science Professional Certificate

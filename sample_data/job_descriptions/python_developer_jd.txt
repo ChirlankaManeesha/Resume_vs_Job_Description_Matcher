@@ -1,0 +1,22 @@
+Job Title: Python Developer
+Company: DataStream Dynamics
+Location: Seattle, WA
+Experience Required: 3+ years
+
+Job Summary:
+Join our backend team to build robust APIs and automated processing systems using modern Python frameworks.
+
+Required Skills:
+- 3+ years software development experience with Python.
+- Deep expertise in FastAPI, Django, or Flask.
+- Relational database design and query tuning in PostgreSQL.
+- Experience with Docker, asynchronous programming, and REST APIs.
+- Bachelor's degree in Computer Science or equivalent.
+
+Preferred Skills:
+- Celery, Redis, AWS (S3, EC2, ECS), Kubernetes, Pytest.
+
+Responsibilities:
+- Architect and develop scalable backend microservices in FastAPI.
+- Manage data pipelines and asynchronous job queues with Celery and Redis.
+- Write unit tests and maintain high test coverage.

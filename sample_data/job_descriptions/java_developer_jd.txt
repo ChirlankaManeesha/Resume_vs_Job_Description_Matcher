@@ -1,0 +1,28 @@
+Job Title: Senior Java Developer
+Company: Enterprise Cloud Solutions
+Location: Austin, TX (Hybrid)
+Experience Required: 3+ years
+
+Job Summary:
+We are seeking a talented Senior Java Developer to join our backend engineering team. In this role, you will design, develop, and maintain high-performance microservices, REST APIs, and enterprise cloud applications.
+
+Required Qualifications & Skills:
+- 3+ years of professional backend software development experience.
+- Strong proficiency in Java (Java 11 or 17), Spring Boot, and Spring Data JPA / Hibernate.
+- Hands-on experience with relational databases (MySQL or PostgreSQL) and SQL query optimization.
+- Proven experience designing and implementing secure RESTful APIs and microservice architectures.
+- Solid understanding of Git version control, Maven/Gradle, and unit testing with JUnit/Mockito.
+- Bachelor's degree in Computer Science, Software Engineering, or related technical field.
+
+Preferred Qualifications:
+- Experience with Docker, Kubernetes, and containerized deployments.
+- Familiarity with caching systems such as Redis.
+- Knowledge of AWS or cloud infrastructure.
+- Relevant Java or Cloud certifications (Oracle Java Associate / Spring Professional).
+
+Key Responsibilities:
+- Design, build, and deploy scalable Java Spring Boot microservices.
+- Develop REST APIs and integrate backend services with frontend applications.
+- Optimize database queries, schemas, and indexing for high-volume transactions.
+- Participate in code reviews, technical design discussions, and automated testing.
+- Troubleshoot, debug, and upgrade existing backend systems.

@@ -1,0 +1,32 @@
+SARAH CHEN
+Email: sarah.chen@example.com | Phone: +1-555-482-9011 | Location: Seattle, WA
+LinkedIn: linkedin.com/in/sarahchen-py | Portfolio: sarahchen.io
+
+PROFESSIONAL SUMMARY
+Backend Python Developer with 3+ years of experience specializing in FastAPI, Django, Flask, PostgreSQL, and scalable microservice architectures. Proven track record in asynchronous API development, automated data pipelines, and cloud deployment with AWS and Docker.
+
+TECHNICAL SKILLS
+- Languages: Python, SQL, Bash, JavaScript
+- Frameworks: FastAPI, Django, Flask, Celery, SQLAlchemy, Pytest
+- Databases: PostgreSQL, MongoDB, Redis
+- Cloud & DevOps: AWS (EC2, S3, RDS), Docker, Kubernetes, CI/CD, Git, GitHub Actions
+- Concepts: REST API, Asynchronous Programming, Microservices, Data Modeling
+
+PROFESSIONAL EXPERIENCE
+Python Backend Engineer | DataBridge Technologies (2022 – Present)
+- Developed asynchronous RESTful microservices using FastAPI and SQLAlchemy connected to PostgreSQL.
+- Implemented background job processing pipelines using Celery and Redis broker.
+- Containerized microservices using Docker and orchestrated deployments on AWS ECS.
+- Designed comprehensive test suites with Pytest achieving 90% code coverage.
+
+Junior Software Engineer | WebCore Solutions (2021 – 2022)
+- Built backend APIs with Django REST Framework for customer portal applications.
+- Created data migration scripts and automated database indexing for PostgreSQL.
+- Integrated third-party payment gateways (Stripe) and webhook notification services.
+
+EDUCATION
+Bachelor of Science in Software Engineering | University of Washington (2017 – 2021)
+
+CERTIFICATIONS
+- AWS Certified Cloud Practitioner
+- Certified Python Associate

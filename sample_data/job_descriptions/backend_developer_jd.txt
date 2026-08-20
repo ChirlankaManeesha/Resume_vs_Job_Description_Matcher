@@ -1,0 +1,22 @@
+Job Title: Backend Developer
+Company: Fintech Global
+Location: Remote
+Experience Required: 2+ years
+
+Job Summary:
+Looking for a Backend Developer to build scalable payment infrastructure and distributed data services.
+
+Required Skills:
+- 2+ years backend engineering experience with Java, Spring Boot, or Node.js.
+- Strong knowledge of relational databases like MySQL or PostgreSQL.
+- Experience building RESTful web services and API security.
+- Understanding of Git, CI/CD pipelines, and microservices architecture.
+- Bachelor's degree in Computer Science or related degree.
+
+Preferred Skills:
+- Docker, Kubernetes, AWS, Redis caching.
+
+Responsibilities:
+- Build and maintain core payment APIs.
+- Design database schemas and write optimized SQL queries.
+- Collaborate with frontend and mobile engineering teams.

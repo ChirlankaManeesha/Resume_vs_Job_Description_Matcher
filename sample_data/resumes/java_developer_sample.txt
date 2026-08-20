@@ -1,0 +1,35 @@
+ALEX MORGAN
+Email: alex.morgan@example.com | Phone: +1-555-019-2834 | LinkedIn: linkedin.com/in/alexmorgan-dev
+Location: Austin, TX | GitHub: github.com/alexm-dev
+
+PROFESSIONAL SUMMARY
+Senior Java Backend Engineer with 4.5 years of experience building resilient microservices, high-throughput RESTful APIs, and distributed database systems. Skilled in Java 17, Spring Boot, Hibernate, MySQL, Redis, Git, and REST API architecture. Passionate about clean code, test-driven development, and database query optimization.
+
+TECHNICAL SKILLS
+- Programming Languages: Java (8/11/17), SQL, JavaScript, HTML, CSS
+- Frameworks & Libraries: Spring Boot, Spring Cloud, Spring Data JPA, Hibernate, JUnit, Mockito
+- Databases & Caching: MySQL, PostgreSQL, Redis
+- Tools & DevOps: Git, GitHub, Maven, Gradle, Postman, JIRA, Linux, Docker (Basics)
+- Architecture: Microservices, RESTful API Design, MVC, OOP, Design Patterns
+
+PROFESSIONAL EXPERIENCE
+Senior Software Engineer | Apex Tech Solutions (2022 – Present)
+- Designed and implemented 15+ Spring Boot microservices handling over 5 million daily API transactions.
+- Optimized complex MySQL queries and indexed database tables, reducing query latency by 35%.
+- Integrated Redis caching layer to handle high-frequency session authentication and catalog lookups.
+- Developed robust REST APIs and integrated frontend React applications with backend data services.
+- Collaborated with QA team to maintain 85%+ unit test coverage using JUnit and Mockito.
+
+Software Engineer | CloudScale Systems (2020 – 2022)
+- Built enterprise Java services utilizing Spring Boot and Hibernate ORM connecting to PostgreSQL database.
+- Implemented JWT-based authentication and role-based access control (RBAC) security modules.
+- Refactored legacy monolithic endpoints into decoupled RESTful services, improving API reliability.
+- Managed code versioning, branch strategies, and pull requests on GitHub.
+
+EDUCATION
+Bachelor of Science in Computer Science (B.S. in CS) | University of Texas at Austin (2016 – 2020)
+GPA: 3.8 / 4.0
+
+CERTIFICATIONS
+- Oracle Certified Associate, Java SE 8 Programmer
+- Spring Professional Certification

@@ -1,0 +1,22 @@
+Job Title: Data Scientist
+Company: Apex Analytics
+Location: Boston, MA
+Experience Required: 2+ years
+
+Job Summary:
+Join our data science group to uncover trends, build predictive models, and deliver actionable business intelligence.
+
+Required Skills:
+- 2+ years experience in statistical analysis, predictive modeling, and machine learning.
+- Strong proficiency in Python, SQL, Pandas, NumPy, and Scikit-learn.
+- Hands-on experience with regression, classification, and clustering algorithms.
+- Experience with data visualization tools (Tableau, Power BI, or Matplotlib).
+- Master's or Bachelor's in Statistics, Data Science, Computer Science, or related field.
+
+Preferred Skills:
+- Deep Learning (TensorFlow/PyTorch), NLP, Snowflake, AWS.
+
+Responsibilities:
+- Build and evaluate machine learning models for forecasting and customer analytics.
+- Develop automated ETL pipelines to extract and transform large datasets.
+- Present insights and predictive findings to stakeholders.

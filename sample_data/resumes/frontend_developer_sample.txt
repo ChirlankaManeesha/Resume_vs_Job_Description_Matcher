@@ -1,0 +1,28 @@
+DAVID LI
+Email: david.li@example.com | Phone: +1-555-891-3420 | Location: San Francisco, CA
+LinkedIn: linkedin.com/in/davidli-frontend | GitHub: github.com/davidli-ui
+
+PROFESSIONAL SUMMARY
+Frontend React Developer with 3.5 years of experience developing responsive, accessible, and high-performance web applications using React, TypeScript, Redux Toolkit, Tailwind CSS, HTML5, and CSS3. Strong focus on state management, modern UI/UX design systems, and frontend performance optimization.
+
+TECHNICAL SKILLS
+- Languages: JavaScript (ES6+), TypeScript, HTML5, CSS3, SCSS
+- Frameworks & Libraries: React.js, Next.js, Redux Toolkit, Zustand, React Router, Vite
+- Styling & UI: Tailwind CSS, Material-UI, Styled Components, Framer Motion
+- Tools & Testing: Git, Webpack, Jest, React Testing Library, Postman, Figma
+- Concepts: Responsive Web Design, Component Architecture, Web Vitals, REST API Integration
+
+PROFESSIONAL EXPERIENCE
+Frontend Engineer | Nova Interactive (2022 – Present)
+- Engineered dynamic web dashboards and single-page applications using React, TypeScript, and Vite.
+- Implemented global state management using Redux Toolkit and Zustand, reducing re-renders by 40%.
+- Integrated RESTful backend endpoints with Axios and React Query for cached data fetching.
+- Built reusable modular UI component library based on design tokens and Figma specifications.
+
+UI Developer | PixelCraft Media (2021 – 2022)
+- Developed responsive landing pages and user portals with HTML5, CSS3, JavaScript, and React.
+- Optimized core web vitals and client-side bundle size, improving Lighthouse performance score to 95+.
+- Implemented accessible keyboard navigation and WCAG 2.1 compliance standards.
+
+EDUCATION
+Bachelor of Science in Information Technology | San Jose State University (2017 – 2021)

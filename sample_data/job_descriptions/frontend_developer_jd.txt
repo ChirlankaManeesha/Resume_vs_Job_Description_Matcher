@@ -1,0 +1,22 @@
+Job Title: Frontend React Developer
+Company: WebFront Innovations
+Location: San Francisco, CA
+Experience Required: 3+ years
+
+Job Summary:
+Seeking a passionate Frontend React Developer to create engaging, accessible, and fast web dashboards.
+
+Required Skills:
+- 3+ years of frontend development experience with React.js and TypeScript.
+- Strong knowledge of HTML5, CSS3, JavaScript (ES6+), and responsive design.
+- State management experience using Redux Toolkit or Zustand.
+- Experience with REST API integration and modern frontend tooling (Vite, Webpack).
+- Bachelor's degree in Computer Science, IT, or related discipline.
+
+Preferred Skills:
+- Next.js, Tailwind CSS, Jest, Figma design systems.
+
+Responsibilities:
+- Build modular React components and responsive web applications.
+- Optimize frontend bundle size and web vitals for performance.
+- Collaborate with backend engineers on API contracts.
